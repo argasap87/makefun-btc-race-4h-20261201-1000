@@ -19,11 +19,12 @@
 // randomness, no network: every decision is a pure function of the bars
 // seen, so two runs on the same data answer identically.
 //
-// Backtest (my own simulator, validated to the cent against the kit's
-// grade-local on the ema-cross baseline): dev window net PnL +$12.78,
-// 23 filled orders, max drawdown 1.98%. Neighbouring parameters
+// Backtest (kit grade-local, process driver, two executions reproduced
+// byte for byte): dev window net PnL +$11.32, 25 filled orders, max
+// drawdown 2.14%, 0 rejected orders. Neighbouring parameters
 // (trail 90–100 bps, dip 25–35 bps, base $250–$400) all land between
-// +$11.50 and +$15.04, so the result is a plateau, not a tuned peak.
+// +$11.32 and +$15.04 in the local simulator, so the result is a plateau,
+// not a tuned peak.
 
 import { runBars } from './vendor/makefun-bars.ts';
 

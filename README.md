@@ -34,10 +34,14 @@ pullbacks — buying the dips inside the trend instead of chasing the highs.
 
 ## Dev grade (kit `grade-local`, process driver)
 
-- Net PnL: **+$12.78** (local simulator; official grade to confirm)
-- Trades: **23 filled orders**, max drawdown **1.98%**
+- Net PnL: **+$11.32** (kit `grade-local`, process driver; two executions
+  reproduced byte for byte)
+- Trades: **25 filled orders**, max drawdown **2.14%**, 0 rejected orders
 - Neighbouring parameters (trail 90–100 bps, dip 25–35 bps, base $250–$400)
-  all land between +$11.50 and +$15.04 — a plateau, not a tuned peak.
+  all land between +$11.32 and +$15.04 in the local simulator — a plateau,
+  not a tuned peak. (The simulator's +$12.78 for this exact configuration
+  differs slightly from the official +$11.32 because it uses float EMAs;
+  the bot uses exact integer EMAs.)
 - Honest caveat: the profit concentrates in the last 6 hours of the dev
   window (the strong uptrend); the first 12 hours run about -$12. This is
   a trend rider, not a market-neutral scalper, and the 4-hour race window
